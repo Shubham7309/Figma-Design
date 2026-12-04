@@ -34,15 +34,6 @@ Figma1/
 └── assets/             # Local PNG and SVG icons, illustrations, avatars, and thumbnails
 ```
 
-## Getting Started
-
-Open `index.html` directly in a browser, or serve the folder locally:
-
-```bash
-python -m http.server 8000
-```
-
-Then visit `http://localhost:8000`.
 # Wanderlust — Welcome to Dream Travel (Figma Design 2)
 
 A responsive static HTML5 and CSS3 landing page converted from the **Wonderlust** Figma design, built to match the exact Figma viewport geometry for Mobile (`390px`) and Tablet (`768px`) alongside a 4-column Desktop (`1280px+`) layout.
@@ -94,13 +85,3 @@ Figma2/
     ├── swiss-alps.png
     └── tokyo.png
 ```
-
-## Getting Started
-
-Open `index.html` directly in a browser, or serve the folder locally:
-
-```bash
-python -m http.server 8000
-```
-
-Then visit `http://localhost:8000`.
